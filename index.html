@@ -1,783 +1,359 @@
-<!DOCTYPE html>
+
+<!doctype html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SD Negeri Kedungrejo 1 — Portal Resmi & Story Sekolah</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    body { font-family: 'Plus Jakarta Sans', sans-serif; }
-    .glass-nav { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(14px); }
-    .story-ring {
-      background: linear-gradient(45deg, #2563eb, #7c3aed, #ec4899);
-      padding: 3px;
-    }
-    .no-scrollbar::-webkit-scrollbar { display: none; }
-    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-    .fade-in { animation: fadeIn 0.35s ease-out; }
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(8px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Website resmi SD Negeri Kedungrejo 1, Kecamatan Bantaran, Kabupaten Probolinggo.">
+<title>SD Negeri Kedungrejo 1 | Website Resmi</title>
+<style>
+:root{--navy:#10365f;--blue:#1d5f96;--gold:#d9ad51;--ink:#26384d;--muted:#68798b;--pale:#f3f7fb;--line:#e2eaf1}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.65}
+a{text-decoration:none;color:inherit}
+.wrap{width:min(1160px,92%);margin:auto}
+.top{background:#092744;color:#e4edf6;font-size:12px;padding:8px 0}
+.top .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{position:sticky;top:0;background:#fff;z-index:10;box-shadow:0 2px 12px #102b5210}
+.head{min-height:86px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{height:55px;width:55px;border:2px solid #e4ebf2;border-radius:50%;display:grid;place-items:center;color:var(--navy);font-weight:900;background:#f5f9fc}
+.brand b{display:block;color:var(--navy);font-size:15px}
+.brand small{display:block;color:var(--muted);font-size:11px}
+nav{display:flex;align-items:center;gap:20px;font-size:12px;font-weight:bold;color:#40536a}
+nav a{padding:31px 0;border-bottom:3px solid transparent}
+nav a:hover{color:var(--blue);border-color:var(--gold)}
+nav .admin{background:var(--navy);color:white;padding:10px 16px;border-radius:3px}
+.hamb{display:none;background:white;border:1px solid var(--line);padding:9px 12px;border-radius:4px;font-size:20px}
+.hero{min-height:475px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#092744ed 0%,#10365fbb 55%,#10365f35 100%),url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1900&q=85') center/cover}
+.hero-text{padding:75px 0;max-width:700px}
+.crumb{font-size:12px;color:#dce7f1;margin-bottom:20px}
+.eyebrow{color:#f3d58f;font-size:12px;font-weight:bold;letter-spacing:1.6px;text-transform:uppercase}
+.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.12;margin:13px 0 17px;letter-spacing:-1px}
+.hero p{max-width:630px;color:#edf3f8;font-size:15px;margin-bottom:26px}
+.btn{display:inline-block;background:var(--gold);color:#183653;padding:12px 20px;border-radius:3px;font-size:12px;font-weight:bold}
+.btn.alt{background:transparent;border:1px solid #ffffffa8;color:white;margin-left:8px}
+.quick{position:relative;margin-top:-30px;background:#fff;box-shadow:0 12px 35px #0e2d4c18;display:grid;grid-template-columns:repeat(4,1fr);border-radius:4px;overflow:hidden}
+.quick a{padding:20px;display:flex;align-items:center;gap:12px;border-right:1px solid var(--line)}
+.quick a:last-child{border:0}
+.ico{height:42px;width:42px;border-radius:50%;background:#edf4fa;color:var(--blue);display:grid;place-items:center;font-size:20px;flex:none}
+.quick b{display:block;color:var(--navy);font-size:13px}
+.quick small{font-size:11px;color:var(--muted)}
+section{padding:72px 0}
+.soft{background:var(--pale)}
+.title{text-align:center;max-width:700px;margin:0 auto 35px}
+.title span,.tag{font-size:11px;color:#a47b28;font-weight:bold;letter-spacing:1.5px;text-transform:uppercase}
+.title h2{color:var(--navy);font-size:31px;line-height:1.2;margin:8px 0 12px}
+.title p{color:var(--muted);font-size:14px;margin:0}
+.profile{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.photo{height:340px;position:relative;overflow:hidden;background:#dce8f2}
+.photo img{width:100%;height:100%;object-fit:cover}
+.caption{position:absolute;bottom:0;left:0;right:0;padding:34px 20px 16px;color:white;font-weight:bold;background:linear-gradient(transparent,#092744df)}
+.profile h2{font-size:30px;line-height:1.2;color:var(--navy);margin:10px 0 15px}
+.profile p{font-size:14px;color:var(--muted)}
+.checks{padding:0;list-style:none}
+.checks li{padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}
+.checks li:before{content:"✓";color:#ad842e;font-weight:bold;margin-right:10px}
+.vision{background:var(--navy);color:white;border-left:5px solid var(--gold);padding:34px 38px;display:flex;justify-content:space-between;gap:20px;align-items:center}
+.vision h2{margin:5px 0;font-size:29px}
+.vision p{color:#dce8f3;margin:0;font-size:14px;max-width:820px}
+.star{font-size:45px;color:var(--gold)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{border:1px solid var(--line);background:#fff;border-radius:4px;overflow:hidden;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 30px #102b5215}
+.card img{width:100%;height:185px;object-fit:cover;display:block}
+.body{padding:18px}
+.date{font-size:10px;color:#a47b28;font-weight:bold}
+.body h3{color:var(--navy);font-size:17px;line-height:1.35;margin:8px 0}
+.body p{color:var(--muted);font-size:13px}
+.more{font-size:11px;color:var(--blue);font-weight:bold}
+.people{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.person{text-align:center;background:white;border:1px solid var(--line);padding:22px 12px}
+.avatar{width:80px;height:80px;border-radius:50%;background:#eaf2f9;margin:0 auto 12px;display:grid;place-items:center;color:var(--blue);font-size:30px}
+.person b{display:block;color:var(--navy);font-size:13px}
+.person small{color:var(--muted);font-size:11px}
+.stats{background:var(--blue);color:white;padding:32px 0}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+.stats strong{display:block;color:#ffe2a0;font-size:23px}
+.stats span{font-size:12px;color:#e1edf8}
+.gallery{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:170px 170px;gap:12px}
+.gallery img{width:100%;height:100%;object-fit:cover}
+.gallery img:first-child{grid-row:span 2}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.contactbox{border:1px solid var(--line);padding:24px}
+.contactbox h3{color:var(--navy);margin-top:0}
+.contactbox p,.contactbox div{font-size:13px;color:var(--muted)}
+.contactbox div{padding:9px 0;border-bottom:1px solid var(--line)}
+footer{background:#092744;color:#e4edf6;padding:38px 0 16px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:25px;padding-bottom:25px}
+.foot h3,.foot h4{margin:0 0 10px}
+.foot p,.foot a{font-size:12px;color:#c1d0df}
+.foot a{display:block;margin:6px 0}
+.copy{border-top:1px solid #ffffff26;padding-top:14px;color:#a9bdcf;font-size:11px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media(max-width:900px){
+nav{display:none;position:absolute;top:86px;left:0;right:0;background:white;padding:12px 4%;box-shadow:0 10px 25px #102b5218;flex-direction:column;align-items:stretch;gap:0}
+nav.open{display:flex}
+nav a{padding:12px 4px;border-bottom:1px solid var(--line)}
+.hamb{display:block}
+.quick{grid-template-columns:1fr 1fr}
+.quick a:nth-child(2){border-right:0}
+.quick a:nth-child(-n+2){border-bottom:1px solid var(--line)}
+.profile{gap:25px}
+.people{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+.top .wrap{justify-content:center;text-align:center}
+.brand b{font-size:12px}
+.logo{width:47px;height:47px}
+.hero{min-height:440px}
+.hero-text{padding:60px 0}
+.hero p{font-size:14px}
+.quick{margin-top:-15px}
+.quick a{padding:14px 10px}
+.ico{width:35px;height:35px}
+.quick b{font-size:12px}
+.quick small{font-size:10px}
+section{padding:52px 0}
+.title h2,.profile h2{font-size:25px}
+.profile{grid-template-columns:1fr}
+.photo{height:250px}
+.vision{padding:25px;display:block}
+.star{display:none}
+.cards{grid-template-columns:1fr}
+.people{grid-template-columns:1fr 1fr}
+.gallery{grid-template-columns:1fr 1fr;grid-template-rows:140px 140px 140px}
+.gallery img:first-child{grid-row:auto}
+.contact{grid-template-columns:1fr}
+.foot{grid-template-columns:1fr;gap:18px}
+.stats strong{font-size:18px}
+.stats span{font-size:10px}
+}
+</style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col">
-
-  <!-- ==================== KONFIGURASI ==================== -->
-  <script>
-    const API_URL = "https://script.google.com/macros/s/AKfycbwMsWQbk_vJ6XHBv2C0nL4ni_4b9Yj_HYSuBF0H4vFQOl6kmYHrkWmmSDHsslL-XBXr/exec";
-    const ADMIN_PASSWORD = "admin123";
-  </script>
-  <!-- ===================================================== -->
-
-  <!-- NAVBAR MODERN -->
-  <header class="sticky top-0 z-40 glass-nav border-b border-slate-200/80">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
-      <!-- LOGO SEKOLAH -->
-      <button onclick="pindahHalaman('story')" class="flex items-center gap-3 text-left">
-        <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-blue-600 to-indigo-700 text-white flex items-center justify-center font-extrabold text-base shadow-md shadow-blue-600/20">
-          SD
-        </div>
-        <div>
-          <h1 class="font-extrabold text-slate-900 leading-tight text-sm sm:text-base">SDN Kedungrejo 1</h1>
-          <p class="text-[11px] text-slate-500 font-medium">Kec. Bantaran • Kab. Probolinggo</p>
-        </div>
-      </button>
-
-      <!-- NAVIGASI 2 HALAMAN UTAMA (DESKTOP) -->
-      <nav class="hidden md:flex items-center bg-slate-100/90 p-1 rounded-2xl border border-slate-200/70">
-        <button id="nav-desktop-story" onclick="pindahHalaman('story')" class="nav-tab px-5 py-2 rounded-xl text-xs font-bold transition bg-white text-blue-600 shadow-sm">
-          📸 Story & Kabar Sekolah
-        </button>
-        <button id="nav-desktop-profil" onclick="pindahHalaman('profil')" class="nav-tab px-5 py-2 rounded-xl text-xs font-bold transition text-slate-600 hover:text-slate-900">
-          🏫 Profil & Personil Guru
-        </button>
-      </nav>
-
-      <!-- TOMBOL ADMIN -->
-      <button onclick="bukaModalAdmin()" class="px-3.5 sm:px-4 py-2 rounded-xl bg-slate-900 hover:bg-blue-700 text-white text-xs font-bold transition shadow-sm flex items-center gap-1.5">
-        <span>🔐</span> <span id="btnAdminText">Admin</span>
-      </button>
-    </div>
-
-    <!-- NAVIGASI 2 HALAMAN UTAMA (TAMPILAN HP) -->
-    <div class="md:hidden grid grid-cols-2 border-t border-slate-200/70 bg-white">
-      <button id="nav-mobile-story" onclick="pindahHalaman('story')" class="py-2.5 text-xs font-extrabold text-blue-600 border-b-2 border-blue-600">
-        📸 Story Sekolah
-      </button>
-      <button id="nav-mobile-profil" onclick="pindahHalaman('profil')" class="py-2.5 text-xs font-bold text-slate-500 border-b-2 border-transparent">
-        🏫 Profil & Guru
-      </button>
-    </div>
-  </header>
-
-  <!-- ===================================================================== -->
-  <!-- HALAMAN 1: BERANDA UTAMA (STORY SEKOLAH & KABAR MINGGUAN)             -->
-  <!-- ===================================================================== -->
-  <main id="halaman-story" class="flex-1 fade-in">
-    
-    <!-- BANNER SAMBUTAN RINGKAS -->
-    <section class="bg-gradient-to-r from-blue-700 via-indigo-700 to-blue-800 text-white">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div>
-          <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-[11px] font-bold tracking-wide mb-2">
-            ✨ KABAR TERKINI SD NEGERI KEDUNGREJO 1
-          </span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Story & Dokumentasi Kegiatan</h2>
-          <p class="text-blue-100 text-xs sm:text-sm mt-1">Potret keseruan belajar, prestasi siswa, dan agenda sekolah setiap minggunya.</p>
-        </div>
-        <button onclick="pindahHalaman('profil')" class="self-start sm:self-center px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-xs font-bold transition">
-          Kenali Profil & Guru Kami →
-        </button>
-      </div>
-    </section>
-
-    <!-- HIGHLIGHTS STORY BAR (ALA STORY MODERN) -->
-    <section class="bg-white border-b border-slate-200/80 py-5">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6">
-        <p class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-3">Sorotan Story Terbaru (Klik untuk melihat)</p>
-        <div id="storyBar" class="flex items-center gap-4 overflow-x-auto no-scrollbar pb-1">
-          <!-- Diisi otomatis lewat JS -->
-        </div>
-      </div>
-    </section>
-
-    <!-- FILTER & LINIMASA KEGIATAN -->
-    <section class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
-      <div class="flex flex-wrap items-center justify-between gap-3 mb-8">
-        <div class="flex flex-wrap gap-2" id="filterKategori">
-          <button onclick="filterBerita('Semua')" class="filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-sm transition">Semua</button>
-          <button onclick="filterBerita('Kegiatan Belajar')" class="filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition">Kegiatan Belajar</button>
-          <button onclick="filterBerita('Prestasi & Lomba')" class="filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition">Prestasi & Lomba</button>
-          <button onclick="filterBerita('Pengumuman')" class="filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition">Pengumuman</button>
-        </div>
-        <p class="text-xs text-slate-400 font-medium" id="jumlahPostingan"></p>
-      </div>
-
-      <!-- LOADING -->
-      <div id="loadingBerita" class="text-center py-20">
-        <div class="inline-block w-10 h-10 border-4 border-blue-600 border-t-transparent rounded-full animate-spin"></div>
-        <p class="text-sm text-slate-500 mt-3 font-medium">Memuat story & dokumentasi sekolah...</p>
-      </div>
-
-      <!-- GRID KARTU STORY -->
-      <div id="gridBerita" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7 hidden"></div>
-
-      <!-- KOSONG -->
-      <div id="kosongBerita" class="hidden text-center py-16 bg-white rounded-3xl border border-dashed border-slate-300">
-        <p class="text-4xl mb-2">📷</p>
-        <p class="font-bold text-slate-700">Belum ada story pada kategori ini</p>
-        <p class="text-xs text-slate-500 mt-1">Klik tombol Admin di pojok kanan atas untuk menambahkan foto kegiatan baru.</p>
-      </div>
-    </section>
-  </main>
-
-  <!-- ===================================================================== -->
-  <!-- HALAMAN 2: PROFIL SEKOLAH & PERSONIL BAPAK/IBU GURU                   -->
-  <!-- ===================================================================== -->
-  <main id="halaman-profil" class="flex-1 hidden fade-in">
-    
-    <!-- HEADER PROFIL -->
-    <section class="bg-gradient-to-br from-slate-900 via-blue-950 to-indigo-950 text-white py-12 sm:py-16">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-12 gap-8 items-center">
-        <div class="md:col-span-7 space-y-4">
-          <span class="inline-block px-3.5 py-1 rounded-full bg-blue-500/20 border border-blue-400/30 text-blue-200 text-xs font-bold">
-            🏫 PROFIL SATUAN PENDIDIKAN
-          </span>
-          <h2 class="text-3xl sm:text-4xl font-extrabold leading-tight">SD Negeri Kedungrejo 1</h2>
-          <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-            Lembaga pendidikan dasar negeri di Kecamatan Bantaran, Kabupaten Probolinggo yang berkomitmen menghadirkan pembelajaran mendalam, berkarakter Pancasila, dan adaptif terhadap perkembangan teknologi.
-          </p>
-        </div>
-        <div class="md:col-span-5 bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-6 space-y-3 text-sm">
-          <div class="flex justify-between border-b border-white/10 pb-2.5">
-            <span class="text-slate-300">Status Sekolah</span>
-            <span class="font-bold text-white">Negeri</span>
-          </div>
-          <div class="flex justify-between border-b border-white/10 pb-2.5">
-            <span class="text-slate-300">Kurikulum</span>
-            <span class="font-bold text-white">Kurikulum Merdeka</span>
-          </div>
-          <div class="flex justify-between border-b border-white/10 pb-2.5">
-            <span class="text-slate-300">Kecamatan</span>
-            <span class="font-bold text-white">Bantaran</span>
-          </div>
-          <div class="flex justify-between">
-            <span class="text-slate-300">Kabupaten / Provinsi</span>
-            <span class="font-bold text-white">Probolinggo, Jawa Timur</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- VISI & MISI -->
-    <section class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
-      <div class="grid md:grid-cols-2 gap-6">
-        <div class="bg-gradient-to-br from-blue-600 to-indigo-700 text-white p-8 rounded-3xl shadow-lg">
-          <span class="inline-block px-3 py-1 rounded-lg bg-white/15 text-xs font-bold mb-4">VISI SEKOLAH</span>
-          <p class="text-lg sm:text-xl font-bold leading-relaxed">
-            "Terwujudnya peserta didik yang beriman, bertakwa kepada Tuhan Yang Maha Esa, berakhlak mulia, cerdas, terampil, mandiri, dan berwawasan global."
-          </p>
-        </div>
-        <div class="bg-white p-8 rounded-3xl border border-slate-200/80 shadow-sm space-y-3">
-          <span class="inline-block px-3 py-1 rounded-lg bg-blue-50 text-blue-700 text-xs font-bold mb-1">MISI SEKOLAH</span>
-          <ul class="space-y-2.5 text-sm text-slate-600">
-            <li class="flex gap-2.5"><span class="text-blue-600 font-bold">✓</span> Menanamkan nilai-nilai keimanan, ketakwaan, dan budi pekerti luhur dalam keseharian.</li>
-            <li class="flex gap-2.5"><span class="text-blue-600 font-bold">✓</span> Melaksanakan pembelajaran mendalam yang aktif, kreatif, dan menyenangkan.</li>
-            <li class="flex gap-2.5"><span class="text-blue-600 font-bold">✓</span> Mengembangkan literasi, numerasi, serta pemanfaatan teknologi digital secara bijak.</li>
-            <li class="flex gap-2.5"><span class="text-blue-600 font-bold">✓</span> Membangun lingkungan sekolah yang aman, bersih, ramah anak, dan inklusif.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- DIREKTORI PERSONIL BAPAK & IBU GURU -->
-    <section class="max-w-6xl mx-auto px-4 sm:px-6 pb-16">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 border-t border-slate-200 pt-10">
-        <div>
-          <p class="text-xs font-extrabold uppercase tracking-widest text-blue-600">Pendidik & Tenaga Kependidikan</p>
-          <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Personil Bapak & Ibu Guru</h3>
-          <p class="text-sm text-slate-500 mt-1">Mengenal jajaran pendidik yang membimbing siswa-siswi SD Negeri Kedungrejo 1.</p>
-        </div>
-        <button onclick="bukaModalAdmin('guru')" class="self-start px-4 py-2.5 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs font-bold transition">
-          + Kelola Data Guru (Admin)
-        </button>
-      </div>
-
-      <!-- GRID KARTU GURU -->
-      <div id="gridGuru" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5 sm:gap-6"></div>
-    </section>
-  </main>
-
-  <!-- FOOTER -->
-  <footer class="bg-slate-900 text-slate-300 py-10 mt-auto">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left">
-      <div>
-        <h4 class="text-white font-extrabold text-base">SD Negeri Kedungrejo 1</h4>
-        <p class="text-xs text-slate-400 mt-1">Desa Kedungrejo, Kec. Bantaran, Kab. Probolinggo, Jawa Timur</p>
-      </div>
-      <p class="text-xs text-slate-500">© 2026 SD Negeri Kedungrejo 1. Seluruh Hak Cipta Dilindungi.</p>
-    </div>
-  </footer>
-
-  <!-- MODAL LIHAT STORY / BACA DETAIL -->
-  <div id="modalBaca" class="fixed inset-0 z-50 bg-slate-900/80 backdrop-blur-sm hidden items-center justify-center p-4">
-    <div class="bg-white max-w-2xl w-full rounded-3xl overflow-hidden shadow-2xl max-h-[90vh] flex flex-col">
-      <div class="relative bg-slate-900">
-        <img id="bacaFoto" src="" alt="Foto Kegiatan" class="w-full max-h-[55vh] object-contain mx-auto" />
-        <button onclick="tutupModalBaca()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-black/60 text-white font-bold hover:bg-black">✕</button>
-      </div>
-      <div class="p-6 sm:p-8 overflow-y-auto space-y-3">
-        <div class="flex items-center gap-3 text-xs">
-          <span id="bacaKategori" class="px-3 py-1 rounded-full bg-blue-100 text-blue-700 font-bold"></span>
-          <span id="bacaTanggal" class="text-slate-400 font-medium"></span>
-        </div>
-        <h3 id="bacaJudul" class="text-xl sm:text-2xl font-extrabold text-slate-900"></h3>
-        <p id="bacaIsi" class="text-slate-600 text-sm sm:text-base leading-relaxed whitespace-pre-line pt-1"></p>
-      </div>
-    </div>
-  </div>
-
-  <!-- MODAL ADMIN (KELOLA STORY & DATA GURU) -->
-  <div id="modalAdmin" class="fixed inset-0 z-50 bg-slate-900/75 backdrop-blur-sm hidden items-center justify-center p-4">
-    <div class="bg-white max-w-lg w-full rounded-3xl p-6 sm:p-8 shadow-2xl max-h-[92vh] overflow-y-auto">
-      
-      <!-- FORM LOGIN -->
-      <div id="formLoginAdmin" class="space-y-4">
-        <div class="flex justify-between items-center">
-          <h3 class="text-xl font-extrabold text-slate-900">Login Admin Sekolah</h3>
-          <button onclick="tutupModalAdmin()" class="text-slate-400 hover:text-slate-700 font-bold text-lg">✕</button>
-        </div>
-        <p class="text-sm text-slate-500">Masukkan kata sandi admin untuk mengelola Story Kegiatan & Data Bapak/Ibu Guru.</p>
-        <input type="password" id="inputPasswordAdmin" placeholder="Masukkan kata sandi..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:border-blue-600 text-sm" />
-        <button onclick="prosesLogin()" class="w-full py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm transition">
-          Masuk Dashboard
-        </button>
-      </div>
-
-      <!-- DASHBOARD SETELAH LOGIN -->
-      <div id="panelUploadAdmin" class="hidden space-y-4">
-        <div class="flex justify-between items-center border-b border-slate-100 pb-3">
-          <div>
-            <h3 class="text-lg font-extrabold text-slate-900">Dashboard Admin</h3>
-            <p class="text-xs text-emerald-600 font-semibold">● Terhubung ke Database Sekolah</p>
-          </div>
-          <div class="flex items-center gap-3">
-            <button onclick="logoutAdmin()" class="text-xs text-red-600 font-bold hover:underline">Keluar</button>
-            <button onclick="tutupModalAdmin()" class="w-8 h-8 rounded-full bg-slate-100 text-slate-600 font-bold">✕</button>
-          </div>
-        </div>
-
-        <!-- TAB PILIHAN ADMIN: UPLOAD STORY VS TAMBAH GURU -->
-        <div class="grid grid-cols-2 gap-2 bg-slate-100 p-1 rounded-xl">
-          <button id="tabAdminStory" onclick="pilihTabAdmin('story')" class="py-2 rounded-lg text-xs font-bold bg-white text-blue-600 shadow-sm">
-            📸 Posting Story
-          </button>
-          <button id="tabAdminGuru" onclick="pilihTabAdmin('guru')" class="py-2 rounded-lg text-xs font-bold text-slate-600">
-            👩‍🏫 Tambah Guru
-          </button>
-        </div>
-
-        <!-- FORM 1: POSTING STORY / BERITA -->
-        <div id="formAdminStory" class="space-y-3.5">
-          <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1">Judul Story / Kegiatan</label>
-            <input type="text" id="judulBaru" placeholder="Contoh: Kegiatan Proyek P5 Kelas 4" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm" />
-          </div>
-          <div class="grid grid-cols-2 gap-3">
-            <div>
-              <label class="block text-xs font-bold text-slate-700 mb-1">Kategori</label>
-              <select id="kategoriBaru" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
-                <option value="Kegiatan Belajar">Kegiatan Belajar</option>
-                <option value="Prestasi & Lomba">Prestasi & Lomba</option>
-                <option value="Pengumuman">Pengumuman</option>
-              </select>
-            </div>
-            <div>
-              <label class="block text-xs font-bold text-slate-700 mb-1">Tanggal</label>
-              <input type="date" id="tanggalBaru" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm" />
-            </div>
-          </div>
-          <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1">Foto Kegiatan</label>
-            <input type="file" id="fotoBaru" accept="image/*" onchange="prosesKompresFoto(event, 'previewFoto', 'story')" class="w-full text-xs text-slate-500 file:mr-3 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-blue-50 file:text-blue-700" />
-            <img id="previewFoto" class="hidden mt-2 w-full h-36 object-cover rounded-xl border border-slate-200" />
-          </div>
-          <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1">Cerita / Deskripsi Singkat</label>
-            <textarea id="isiBaru" rows="3" placeholder="Tuliskan cerita kegiatan..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm"></textarea>
-          </div>
-          <button id="btnSimpanBerita" onclick="kirimBerita()" class="w-full py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow-md transition">
-            🚀 Publikasikan Story
-          </button>
-        </div>
-
-        <!-- FORM 2: TAMBAH PERSONIL GURU -->
-        <div id="formAdminGuru" class="hidden space-y-3.5">
-          <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1">Nama Lengkap & Gelar</label>
-            <input type="text" id="namaGuruBaru" placeholder="Contoh: Agus Hari Sutrisno, S.Pd." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm" />
-          </div>
-          <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1">Jabatan / Tugas Mengajar</label>
-            <input type="text" id="jabatanGuruBaru" placeholder="Contoh: Kepala Sekolah / Guru Kelas 4" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm" />
-          </div>
-          <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1">NIP / Keterangan Tambahan (Opsional)</label>
-            <input type="text" id="ketGuruBaru" placeholder="Contoh: NIP. 19910815... atau Guru Mapel" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm" />
-          </div>
-          <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1">Foto Profil Guru</label>
-            <input type="file" id="fotoGuruBaru" accept="image/*" onchange="prosesKompresFoto(event, 'previewFotoGuru', 'guru')" class="w-full text-xs text-slate-500 file:mr-3 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-blue-50 file:text-blue-700" />
-            <img id="previewFotoGuru" class="hidden mt-2 w-24 h-24 object-cover rounded-full border border-slate-200 mx-auto" />
-          </div>
-          <button id="btnSimpanGuru" onclick="kirimGuru()" class="w-full py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm shadow-md transition">
-            👩‍🏫 Simpan Data Guru
-          </button>
-        </div>
-
-      </div>
-    </div>
-  </div>
-
-  <!-- JAVASCRIPT -->
-  <script>
-    let semuaBerita = [];
-    let semuaGuru = [];
-    let isAdmin = sessionStorage.getItem("sdn_admin_login") === "true";
-    let fotoStoryBase64 = "";
-    let fotoGuruBase64 = "";
-
-    document.getElementById("tanggalBaru").valueAsDate = new Date();
-
-    const contohBerita = [
-      {
-        id: "DEMO-1",
-        tanggal: "2026-12-04",
-        judul: "Pembelajaran Interaktif Berbasis Digital di Kelas",
-        kategori: "Kegiatan Belajar",
-        isi: "Siswa-siswi SD Negeri Kedungrejo 1 antusias mengikuti pembelajaran menggunakan media interaktif untuk melatih kemampuan bernalar kritis dan kolaborasi.",
-        foto: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80"
-      },
-      {
-        id: "DEMO-2",
-        tanggal: "2026-11-25",
-        judul: "Peringatan Hari Guru Nasional di SDN Kedungrejo 1",
-        kategori: "Prestasi & Lomba",
-        isi: "Keluarga besar SD Negeri Kedungrejo 1 melaksanakan upacara dan pentas seni siswa dalam rangka memperingati Hari Guru Nasional.",
-        foto: "https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=800&q=80"
-      }
-    ];
-
-    const contohGuru = [
-      {
-        id: "DEMO-G1",
-        nama: "Kepala SD Negeri Kedungrejo 1",
-        jabatan: "Kepala Sekolah",
-        keterangan: "SD Negeri Kedungrejo 1",
-        foto: ""
-      },
-      {
-        id: "DEMO-G2",
-        nama: "Agus Hari Sutrisno, S.Pd.",
-        jabatan: "Guru Kelas & Pengembang Media Digital",
-        keterangan: "Kec. Bantaran, Kab. Probolinggo",
-        foto: ""
-      }
-    ];
-
-    // NAVIGASI ANTAR 2 HALAMAN
-    function pindahHalaman(halaman) {
-      const halStory = document.getElementById("halaman-story");
-      const halProfil = document.getElementById("halaman-profil");
-
-      const dStory = document.getElementById("nav-desktop-story");
-      const dProfil = document.getElementById("nav-desktop-profil");
-      const mStory = document.getElementById("nav-mobile-story");
-      const mProfil = document.getElementById("nav-mobile-profil");
-
-      if (halaman === "story") {
-        halStory.classList.remove("hidden");
-        halProfil.classList.add("hidden");
-
-        dStory.className = "nav-tab px-5 py-2 rounded-xl text-xs font-bold transition bg-white text-blue-600 shadow-sm";
-        dProfil.className = "nav-tab px-5 py-2 rounded-xl text-xs font-bold transition text-slate-600 hover:text-slate-900";
-
-        mStory.className = "py-2.5 text-xs font-extrabold text-blue-600 border-b-2 border-blue-600";
-        mProfil.className = "py-2.5 text-xs font-bold text-slate-500 border-b-2 border-transparent";
-      } else {
-        halStory.classList.add("hidden");
-        halProfil.classList.remove("hidden");
-
-        dProfil.className = "nav-tab px-5 py-2 rounded-xl text-xs font-bold transition bg-white text-blue-600 shadow-sm";
-        dStory.className = "nav-tab px-5 py-2 rounded-xl text-xs font-bold transition text-slate-600 hover:text-slate-900";
-
-        mProfil.className = "py-2.5 text-xs font-extrabold text-blue-600 border-b-2 border-blue-600";
-        mStory.className = "py-2.5 text-xs font-bold text-slate-500 border-b-2 border-transparent";
-      }
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    }
-
-    // MUAT DATA DARI GOOGLE SHEETS
-    async function muatSemuaData() {
-      const loading = document.getElementById("loadingBerita");
-      try {
-        const res = await fetch(API_URL);
-        const data = await res.json();
-
-        // Mendukung format baru {berita, guru} maupun format array lama
-        if (Array.isArray(data)) {
-          semuaBerita = data.length > 0 ? data : contohBerita;
-          semuaGuru = contohGuru;
-        } else {
-          semuaBerita = (data.berita && data.berita.length > 0) ? data.berita : contohBerita;
-          semuaGuru = (data.guru && data.guru.length > 0) ? data.guru : contohGuru;
-        }
-      } catch (err) {
-        console.error(err);
-        semuaBerita = contohBerita;
-        semuaGuru = contohGuru;
-      }
-
-      loading.classList.add("hidden");
-      renderStoryBar();
-      tampilkanBerita("Semua");
-      tampilkanGuru();
-    }
-
-    // RENDER LINGKARAN HIGHLIGHT STORY DI ATAS
-    function renderStoryBar() {
-      const bar = document.getElementById("storyBar");
-      bar.innerHTML = "";
-      semuaBerita.slice(0, 8).forEach(item => {
-        const fotoSrc = item.foto || "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=300&q=80";
-        const itemHtml = `
-          <button onclick='bukaModalBaca(${JSON.stringify(item).replace(/'/g, "&#39;")})' class="flex flex-col items-center gap-1.5 shrink-0 w-20 group">
-            <div class="w-16 h-16 rounded-full story-ring group-hover:scale-105 transition">
-              <img src="${fotoSrc}" alt="${item.judul}" class="w-full h-full object-cover rounded-full border-2 border-white" />
-            </div>
-            <span class="text-[11px] font-semibold text-slate-700 truncate w-full text-center">${item.judul}</span>
-          </button>
-        `;
-        bar.innerHTML += itemHtml;
-      });
-    }
-
-    // RENDER KARTU BERITA / STORY
-    function tampilkanBerita(kategori) {
-      const grid = document.getElementById("gridBerita");
-      const kosong = document.getElementById("kosongBerita");
-      const counter = document.getElementById("jumlahPostingan");
-      grid.innerHTML = "";
-
-      const filtered = kategori === "Semua"
-        ? semuaBerita
-        : semuaBerita.filter(item => item.kategori === kategori);
-
-      counter.textContent = `Menampilkan ${filtered.length} dokumentasi`;
-
-      if (filtered.length === 0) {
-        grid.classList.add("hidden");
-        kosong.classList.remove("hidden");
-        return;
-      }
-
-      kosong.classList.add("hidden");
-      grid.classList.remove("hidden");
-
-      filtered.forEach(item => {
-        const fotoSrc = item.foto || "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=800&q=80";
-        const tombolHapus = isAdmin && !String(item.id).startsWith("DEMO")
-          ? `<button onclick="hapusBerita('${item.id}')" class="text-xs text-red-600 font-bold hover:underline">Hapus</button>`
-          : "";
-
-        grid.innerHTML += `
-          <article class="bg-white rounded-3xl border border-slate-200/80 overflow-hidden shadow-sm hover:shadow-xl transition flex flex-col">
-            <div class="relative h-56 bg-slate-100 overflow-hidden cursor-pointer" onclick='bukaModalBaca(${JSON.stringify(item).replace(/'/g, "&#39;")})'>
-              <img src="${fotoSrc}" alt="${item.judul}" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
-              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-blue-700 text-[11px] font-bold shadow-sm">
-                ${item.kategori}
-              </span>
-            </div>
-            <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
-              <div>
-                <p class="text-xs text-slate-400 font-medium mb-1.5">📅 ${formatTanggal(item.tanggal)}</p>
-                <h4 onclick='bukaModalBaca(${JSON.stringify(item).replace(/'/g, "&#39;")})' class="font-extrabold text-slate-900 text-lg leading-snug hover:text-blue-600 cursor-pointer line-clamp-2">
-                  ${item.judul}
-                </h4>
-                <p class="text-slate-600 text-sm mt-2 line-clamp-3 leading-relaxed">${item.isi}</p>
-              </div>
-              <div class="pt-3 border-t border-slate-100 flex items-center justify-between">
-                <button onclick='bukaModalBaca(${JSON.stringify(item).replace(/'/g, "&#39;")})' class="text-xs font-bold text-blue-600 hover:text-blue-800">
-                  Lihat Story Lengkap →
-                </button>
-                ${tombolHapus}
-              </div>
-            </div>
-          </article>
-        `;
-      });
-    }
-
-    // RENDER DAFTAR PERSONIL GURU (HALAMAN 2)
-    function tampilkanGuru() {
-      const grid = document.getElementById("gridGuru");
-      grid.innerHTML = "";
-
-      semuaGuru.forEach(g => {
-        const avatarFallback = `https://ui-avatars.com/api/?name=${encodeURIComponent(g.nama)}&background=2563eb&color=fff&size=256&bold=true`;
-        const fotoSrc = g.foto ? g.foto : avatarFallback;
-        const tombolHapus = isAdmin && !String(g.id).startsWith("DEMO")
-          ? `<button onclick="hapusGuru('${g.id}')" class="mt-3 text-[11px] text-red-600 font-bold hover:underline">Hapus</button>`
-          : "";
-
-        grid.innerHTML += `
-          <div class="bg-white rounded-3xl border border-slate-200/80 p-5 text-center shadow-sm hover:shadow-md transition flex flex-col items-center">
-            <img src="${fotoSrc}" alt="${g.nama}" class="w-24 h-24 sm:w-28 sm:h-28 rounded-full object-cover border-4 border-blue-50 shadow-sm mb-4" />
-            <h4 class="font-extrabold text-slate-900 text-sm sm:text-base leading-snug">${g.nama}</h4>
-            <span class="mt-1.5 px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-[11px] font-bold">
-              ${g.jabatan}
-            </span>
-            ${g.keterangan ? `<p class="text-xs text-slate-400 mt-2">${g.keterangan}</p>` : ""}
-            ${tombolHapus}
-          </div>
-        `;
-      });
-    }
-
-    function filterBerita(kategori) {
-      document.querySelectorAll(".filter-btn").forEach(btn => {
-        btn.className = "filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition";
-        if (btn.textContent === kategori) {
-          btn.className = "filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-sm transition";
-        }
-      });
-      tampilkanBerita(kategori);
-    }
-
-    function formatTanggal(tgl) {
-      if (!tgl) return "";
-      const d = new Date(tgl);
-      if (isNaN(d)) return tgl;
-      return d.toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
-    }
-
-    // MODAL BACA STORY
-    function bukaModalBaca(item) {
-      document.getElementById("bacaFoto").src = item.foto || "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=800&q=80";
-      document.getElementById("bacaKategori").textContent = item.kategori;
-      document.getElementById("bacaTanggal").textContent = formatTanggal(item.tanggal);
-      document.getElementById("bacaJudul").textContent = item.judul;
-      document.getElementById("bacaIsi").textContent = item.isi;
-      const modal = document.getElementById("modalBaca");
-      modal.classList.remove("hidden");
-      modal.classList.add("flex");
-    }
-
-    function tutupModalBaca() {
-      const modal = document.getElementById("modalBaca");
-      modal.classList.add("hidden");
-      modal.classList.remove("flex");
-    }
-
-    // MODAL & LOGIKA ADMIN
-    function bukaModalAdmin(tabDefault = "story") {
-      const modal = document.getElementById("modalAdmin");
-      modal.classList.remove("hidden");
-      modal.classList.add("flex");
-      cekStatusAdmin();
-      if (isAdmin) pilihTabAdmin(tabDefault);
-    }
-
-    function tutupModalAdmin() {
-      const modal = document.getElementById("modalAdmin");
-      modal.classList.add("hidden");
-      modal.classList.remove("flex");
-    }
-
-    function pilihTabAdmin(tab) {
-      const tStory = document.getElementById("tabAdminStory");
-      const tGuru = document.getElementById("tabAdminGuru");
-      const fStory = document.getElementById("formAdminStory");
-      const fGuru = document.getElementById("formAdminGuru");
-
-      if (tab === "story") {
-        tStory.className = "py-2 rounded-lg text-xs font-bold bg-white text-blue-600 shadow-sm";
-        tGuru.className = "py-2 rounded-lg text-xs font-bold text-slate-600";
-        fStory.classList.remove("hidden");
-        fGuru.classList.add("hidden");
-      } else {
-        tGuru.className = "py-2 rounded-lg text-xs font-bold bg-white text-indigo-600 shadow-sm";
-        tStory.className = "py-2 rounded-lg text-xs font-bold text-slate-600";
-        fGuru.classList.remove("hidden");
-        fStory.classList.add("hidden");
-      }
-    }
-
-    function cekStatusAdmin() {
-      if (isAdmin) {
-        document.getElementById("formLoginAdmin").classList.add("hidden");
-        document.getElementById("panelUploadAdmin").classList.remove("hidden");
-        document.getElementById("btnAdminText").textContent = "Dashboard";
-      } else {
-        document.getElementById("formLoginAdmin").classList.remove("hidden");
-        document.getElementById("panelUploadAdmin").classList.add("hidden");
-        document.getElementById("btnAdminText").textContent = "Admin";
-      }
-    }
-
-    function prosesLogin() {
-      const pass = document.getElementById("inputPasswordAdmin").value;
-      if (pass === ADMIN_PASSWORD) {
-        isAdmin = true;
-        sessionStorage.setItem("sdn_admin_login", "true");
-        document.getElementById("inputPasswordAdmin").value = "";
-        cekStatusAdmin();
-        tampilkanBerita("Semua");
-        tampilkanGuru();
-      } else {
-        alert("Kata sandi admin salah!");
-      }
-    }
-
-    function logoutAdmin() {
-      isAdmin = false;
-      sessionStorage.removeItem("sdn_admin_login");
-      cekStatusAdmin();
-      tampilkanBerita("Semua");
-      tampilkanGuru();
-      tutupModalAdmin();
-    }
-
-    function prosesKompresFoto(event, previewId, tipe) {
-      const file = event.target.files[0];
-      if (!file) return;
-
-      const reader = new FileReader();
-      reader.onload = function(e) {
-        const img = new Image();
-        img.onload = function() {
-          const canvas = document.createElement("canvas");
-          const MAX_WIDTH = tipe === "guru" ? 400 : 800;
-          const scaleSize = MAX_WIDTH / img.width;
-          canvas.width = img.width > MAX_WIDTH ? MAX_WIDTH : img.width;
-          canvas.height = img.width > MAX_WIDTH ? img.height * scaleSize : img.height;
-
-          const ctx = canvas.getContext("2d");
-          ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-
-          const hasilBase64 = canvas.toDataURL("image/jpeg", 0.72);
-          if (tipe === "guru") {
-            fotoGuruBase64 = hasilBase64;
-          } else {
-            fotoStoryBase64 = hasilBase64;
-          }
-
-          const preview = document.getElementById(previewId);
-          preview.src = hasilBase64;
-          preview.classList.remove("hidden");
-        };
-        img.src = e.target.result;
-      };
-      reader.readAsDataURL(file);
-    }
-
-    async function kirimBerita() {
-      const judul = document.getElementById("judulBaru").value.trim();
-      const kategori = document.getElementById("kategoriBaru").value;
-      const tanggal = document.getElementById("tanggalBaru").value;
-      const isi = document.getElementById("isiBaru").value.trim();
-
-      if (!judul || !isi) {
-        alert("Judul dan cerita kegiatan wajib diisi!");
-        return;
-      }
-
-      const btn = document.getElementById("btnSimpanBerita");
-      btn.disabled = true;
-      btn.textContent = "⏳ Mengunggah story...";
-
-      try {
-        await fetch(API_URL, {
-          method: "POST",
-          body: JSON.stringify({
-            action: "tambah_berita",
-            judul, kategori, tanggal, isi,
-            foto: fotoStoryBase64
-          })
-        });
-        alert("Story berhasil dipublikasikan!");
-        document.getElementById("judulBaru").value = "";
-        document.getElementById("isiBaru").value = "";
-        document.getElementById("fotoBaru").value = "";
-        document.getElementById("previewFoto").classList.add("hidden");
-        fotoStoryBase64 = "";
-        tutupModalAdmin();
-        muatSemuaData();
-      } catch (err) {
-        alert("Gagal mengunggah: " + err);
-      } finally {
-        btn.disabled = false;
-        btn.textContent = "🚀 Publikasikan Story";
-      }
-    }
-
-    async function kirimGuru() {
-      const nama = document.getElementById("namaGuruBaru").value.trim();
-      const jabatan = document.getElementById("jabatanGuruBaru").value.trim();
-      const keterangan = document.getElementById("ketGuruBaru").value.trim();
-
-      if (!nama || !jabatan) {
-        alert("Nama lengkap dan jabatan guru wajib diisi!");
-        return;
-      }
-
-      const btn = document.getElementById("btnSimpanGuru");
-      btn.disabled = true;
-      btn.textContent = "⏳ Menyimpan data guru...";
-
-      try {
-        await fetch(API_URL, {
-          method: "POST",
-          body: JSON.stringify({
-            action: "tambah_guru",
-            nama, jabatan, keterangan,
-            foto: fotoGuruBase64
-          })
-        });
-        alert("Data Bapak/Ibu Guru berhasil ditambahkan!");
-        document.getElementById("namaGuruBaru").value = "";
-        document.getElementById("jabatanGuruBaru").value = "";
-        document.getElementById("ketGuruBaru").value = "";
-        document.getElementById("fotoGuruBaru").value = "";
-        document.getElementById("previewFotoGuru").classList.add("hidden");
-        fotoGuruBase64 = "";
-        tutupModalAdmin();
-        pindahHalaman("profil");
-        muatSemuaData();
-      } catch (err) {
-        alert("Gagal menyimpan data guru: " + err);
-      } finally {
-        btn.disabled = false;
-        btn.textContent = "👩‍🏫 Simpan Data Guru";
-      }
-    }
-
-    async function hapusBerita(id) {
-      if (!confirm("Hapus story kegiatan ini?")) return;
-      await fetch(API_URL, { method: "POST", body: JSON.stringify({ action: "hapus_berita", id }) });
-      muatSemuaData();
-    }
-
-    async function hapusGuru(id) {
-      if (!confirm("Hapus data guru ini?")) return;
-      await fetch(API_URL, { method: "POST", body: JSON.stringify({ action: "hapus_guru", id }) });
-      muatSemuaData();
-    }
-
-    cekStatusAdmin();
-    muatSemuaData();
-  </script>
+<body>
+
+<div class="top">
+<div class="wrap">
+<span>✉ Informasi Sekolah dan Layanan Publik</span>
+<span>SD Negeri Kedungrejo 1 · Kecamatan Bantaran · Kabupaten Probolinggo</span>
+</div>
+</div>
+
+<header>
+<div class="wrap head">
+<a class="brand" href="#beranda">
+<div class="logo">SD</div>
+<div>
+<b>SD NEGERI KEDUNGREJO 1</b>
+<small>Sekolah Dasar Negeri · Kabupaten Probolinggo</small>
+</div>
+</a>
+<button class="hamb" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Buka menu">☰</button>
+<nav>
+<a href="#beranda">BERANDA</a>
+<a href="#profil">PROFIL</a>
+<a href="#visi">VISI & MISI</a>
+<a href="#guru">GTK</a>
+<a href="#berita">BERITA</a>
+<a href="#galeri">GALERI</a>
+<a href="#kontak">KONTAK</a>
+<a class="admin" href="#kontak">ADMIN</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="hero" id="beranda">
+<div class="wrap">
+<div class="hero-text">
+<div class="crumb">Beranda / SD Negeri Kedungrejo 1</div>
+<span class="eyebrow">Selamat Datang di Website Resmi</span>
+<h1>Membangun Generasi<br>Unggul dan Berkarakter</h1>
+<p>SD Negeri Kedungrejo 1 berkomitmen menghadirkan pendidikan bermutu, lingkungan belajar yang menyenangkan, serta penguatan karakter berlandaskan nilai-nilai Pancasila.</p>
+<a class="btn" href="#profil">PROFIL SEKOLAH　→</a>
+<a class="btn alt" href="#berita">LIHAT KEGIATAN</a>
+</div>
+</div>
+</section>
+
+<div class="wrap">
+<div class="quick">
+<a href="#profil"><span class="ico">▣</span><span><b>Profil Sekolah</b><small>Identitas dan sejarah</small></span></a>
+<a href="#guru"><span class="ico">♙</span><span><b>Guru & Tendik</b><small>Kenali pendidik kami</small></span></a>
+<a href="#berita"><span class="ico">▤</span><span><b>Berita Sekolah</b><small>Informasi terbaru</small></span></a>
+<a href="#galeri"><span class="ico">▧</span><span><b>Galeri Kegiatan</b><small>Foto aktivitas sekolah</small></span></a>
+</div>
+</div>
+
+<section id="profil">
+<div class="wrap profile">
+<div class="photo">
+<img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1100&q=85" alt="Ilustrasi lingkungan sekolah">
+<div class="caption">SD Negeri Kedungrejo 1 · SMART PANCASILA</div>
+</div>
+<div>
+<span class="tag">Profil Sekolah</span>
+<h2>Pendidikan untuk masa depan yang lebih baik.</h2>
+<p>Selamat datang di website resmi SD Negeri Kedungrejo 1, Kecamatan Bantaran, Kabupaten Probolinggo. Website ini menjadi sarana informasi, komunikasi, dan publikasi program serta kegiatan sekolah.</p>
+<p>Kami berupaya menciptakan suasana belajar yang aman, inklusif, kreatif, dan mendukung setiap peserta didik mengembangkan potensinya.</p>
+<ul class="checks">
+<li>Pembelajaran aktif, kreatif, dan menyenangkan</li>
+<li>Penguatan karakter dan budaya positif</li>
+<li>Kolaborasi sekolah, keluarga, dan masyarakat</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="soft" id="visi">
+<div class="wrap">
+<div class="vision">
+<div>
+<span class="eyebrow">Nilai dan budaya sekolah</span>
+<h2>SMART PANCASILA</h2>
+<p>Mengembangkan peserta didik yang cerdas, berkarakter, mandiri, bergotong royong, dan mengamalkan nilai-nilai Pancasila. Rumusan visi dan misi resmi sekolah dapat dilengkapi pada bagian ini.</p>
+</div>
+<div class="star">✦</div>
+</div>
+</div>
+</section>
+
+<section id="berita">
+<div class="wrap">
+<div class="title">
+<span>Informasi dan Publikasi</span>
+<h2>Berita & Kegiatan Sekolah</h2>
+<p>Ikuti kabar terbaru, aktivitas pembelajaran, program sekolah, dan prestasi peserta didik SD Negeri Kedungrejo 1.</p>
+</div>
+<div class="cards">
+<article class="card">
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80" alt="Kegiatan belajar">
+<div class="body">
+<span class="date">KEGIATAN PEMBELAJARAN</span>
+<h3>Belajar Aktif dan Menyenangkan di Sekolah</h3>
+<p>Contoh tampilan dokumentasi kegiatan pembelajaran dan aktivitas peserta didik.</p>
+<a class="more" href="#kontak">BACA SELENGKAPNYA →</a>
+</div>
+</article>
+<article class="card">
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=80" alt="Siswa belajar bersama">
+<div class="body">
+<span class="date">PROGRAM SEKOLAH</span>
+<h3>Membangun Karakter dan Kebiasaan Positif</h3>
+<p>Contoh tampilan informasi program dan pembiasaan sekolah.</p>
+<a class="more" href="#kontak">BACA SELENGKAPNYA →</a>
+</div>
+</article>
+<article class="card">
+<img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=900&q=80" alt="Guru mendampingi siswa">
+<div class="body">
+<span class="date">INFORMASI SEKOLAH</span>
+<h3>Kolaborasi Guru dan Peserta Didik</h3>
+<p>Contoh tampilan berita dan dokumentasi warga sekolah.</p>
+<a class="more" href="#kontak">BACA SELENGKAPNYA →</a>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<section class="soft" id="guru">
+<div class="wrap">
+<div class="title">
+<span>Sumber Daya Sekolah</span>
+<h2>Guru & Tenaga Kependidikan</h2>
+<p>Informasi pendidik dan tenaga kependidikan SD Negeri Kedungrejo 1.</p>
+</div>
+<div class="people">
+<div class="person"><div class="avatar">♙</div><b>Kepala Sekolah</b><small>Nama dan foto dapat dilengkapi</small></div>
+<div class="person"><div class="avatar">♙</div><b>Guru Kelas</b><small>Nama dan foto dapat dilengkapi</small></div>
+<div class="person"><div class="avatar">♙</div><b>Guru Mata Pelajaran</b><small>Nama dan foto dapat dilengkapi</small></div>
+<div class="person"><div class="avatar">♙</div><b>Tenaga Kependidikan</b><small>Nama dan foto dapat dilengkapi</small></div>
+</div>
+</div>
+</section>
+
+<div class="stats">
+<div class="wrap">
+<div><strong>SMART</strong><span>Budaya sekolah</span></div>
+<div><strong>PANCASILA</strong><span>Landasan karakter</span></div>
+<div><strong>BERSAMA</strong><span>Membangun masa depan</span></div>
+</div>
+</div>
+
+<section id="galeri">
+<div class="wrap">
+<div class="title">
+<span>Dokumentasi Sekolah</span>
+<h2>Galeri Kegiatan</h2>
+<p>Contoh tata letak dokumentasi foto kegiatan belajar dan aktivitas warga sekolah.</p>
+</div>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=80" alt="Pembelajaran">
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=80" alt="Belajar bersama">
+<img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=700&q=80" alt="Kegiatan siswa">
+<img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=700&q=80" alt="Sekolah">
+<img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=700&q=80" alt="Guru dan siswa">
+</div>
+</div>
+</section>
+
+<section class="soft" id="kontak">
+<div class="wrap">
+<div class="title">
+<span>Hubungi Kami</span>
+<h2>Informasi dan Kontak Sekolah</h2>
+<p>Informasi lebih lanjut mengenai layanan pendidikan dan kegiatan sekolah.</p>
+</div>
+<div class="contact">
+<div class="contactbox">
+<h3>SD Negeri Kedungrejo 1</h3>
+<div>📍 Kecamatan Bantaran, Kabupaten Probolinggo, Jawa Timur</div>
+<div>🏫 Jenjang Pendidikan: Sekolah Dasar</div>
+<div>✉ Kontak resmi: silakan ditambahkan</div>
+</div>
+<div class="contactbox">
+<h3>Terhubung dengan Sekolah</h3>
+<p>Website ini menjadi media informasi publik dan dokumentasi kegiatan SD Negeri Kedungrejo 1.</p>
+<a class="btn" href="#beranda">KEMBALI KE BERANDA ↑</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="foot">
+<div>
+<h3>SD NEGERI KEDUNGREJO 1</h3>
+<p>Website resmi sekolah sebagai media informasi, komunikasi, dan publikasi kegiatan pendidikan.</p>
+<p>SMART PANCASILA</p>
+</div>
+<div>
+<h4>Menu Utama</h4>
+<a href="#profil">Profil Sekolah</a>
+<a href="#visi">Visi & Misi</a>
+<a href="#guru">Guru & Tendik</a>
+</div>
+<div>
+<h4>Informasi</h4>
+<a href="#berita">Berita Sekolah</a>
+<a href="#galeri">Galeri Kegiatan</a>
+<a href="#kontak">Kontak</a>
+</div>
+</div>
+<div class="copy">
+<span>© <span id="year"></span> SD Negeri Kedungrejo 1. Hak cipta dilindungi.</span>
+<span>Kecamatan Bantaran · Kabupaten Probolinggo</span>
+</div>
+</div>
+</footer>
+
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('nav').classList.remove('open')));
+</script>
 </body>
 </html>
