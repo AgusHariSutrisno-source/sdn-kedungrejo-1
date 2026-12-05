@@ -1,359 +1,887 @@
 
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Website resmi SD Negeri Kedungrejo 1, Kecamatan Bantaran, Kabupaten Probolinggo.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Website Resmi SD Negeri Kedungrejo 1, Kecamatan Bantaran, Kabupaten Probolinggo">
 <title>SD Negeri Kedungrejo 1 | Website Resmi</title>
+
 <style>
-:root{--navy:#10365f;--blue:#1d5f96;--gold:#d9ad51;--ink:#26384d;--muted:#68798b;--pale:#f3f7fb;--line:#e2eaf1}
-*{box-sizing:border-box}
+:root {
+  --navy:#123456;
+  --blue:#1d5f96;
+  --gold:#d5aa55;
+  --light:#f3f7fb;
+  --text:#26384d;
+  --muted:#68798b;
+  --white:#ffffff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.65}
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
+  line-height:1.7;
+}
 a{text-decoration:none;color:inherit}
-.wrap{width:min(1160px,92%);margin:auto}
-.top{background:#092744;color:#e4edf6;font-size:12px;padding:8px 0}
-.top .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
-header{position:sticky;top:0;background:#fff;z-index:10;box-shadow:0 2px 12px #102b5210}
-.head{min-height:86px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{display:flex;align-items:center;gap:12px}
-.logo{height:55px;width:55px;border:2px solid #e4ebf2;border-radius:50%;display:grid;place-items:center;color:var(--navy);font-weight:900;background:#f5f9fc}
-.brand b{display:block;color:var(--navy);font-size:15px}
-.brand small{display:block;color:var(--muted);font-size:11px}
-nav{display:flex;align-items:center;gap:20px;font-size:12px;font-weight:bold;color:#40536a}
-nav a{padding:31px 0;border-bottom:3px solid transparent}
-nav a:hover{color:var(--blue);border-color:var(--gold)}
-nav .admin{background:var(--navy);color:white;padding:10px 16px;border-radius:3px}
-.hamb{display:none;background:white;border:1px solid var(--line);padding:9px 12px;border-radius:4px;font-size:20px}
-.hero{min-height:475px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#092744ed 0%,#10365fbb 55%,#10365f35 100%),url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1900&q=85') center/cover}
-.hero-text{padding:75px 0;max-width:700px}
-.crumb{font-size:12px;color:#dce7f1;margin-bottom:20px}
-.eyebrow{color:#f3d58f;font-size:12px;font-weight:bold;letter-spacing:1.6px;text-transform:uppercase}
-.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.12;margin:13px 0 17px;letter-spacing:-1px}
-.hero p{max-width:630px;color:#edf3f8;font-size:15px;margin-bottom:26px}
-.btn{display:inline-block;background:var(--gold);color:#183653;padding:12px 20px;border-radius:3px;font-size:12px;font-weight:bold}
-.btn.alt{background:transparent;border:1px solid #ffffffa8;color:white;margin-left:8px}
-.quick{position:relative;margin-top:-30px;background:#fff;box-shadow:0 12px 35px #0e2d4c18;display:grid;grid-template-columns:repeat(4,1fr);border-radius:4px;overflow:hidden}
-.quick a{padding:20px;display:flex;align-items:center;gap:12px;border-right:1px solid var(--line)}
+.container{width:92%;max-width:1160px;margin:auto}
+
+/* INFORMASI ATAS */
+.topbar{
+  background:#092744;
+  color:#e5edf5;
+  font-size:12px;
+  padding:8px 0;
+}
+.topbar .container{
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:8px;
+}
+
+/* HEADER */
+header{
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:white;
+  box-shadow:0 3px 15px #00000010;
+}
+.header-content{
+  min-height:88px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:13px;
+}
+.logo{
+  width:62px;
+  height:62px;
+  border-radius:50%;
+  background:#f2f6fa;
+  border:1px solid #dce5ed;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  flex-shrink:0;
+}
+.logo img{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  padding:3px;
+}
+.brand h2{
+  color:var(--navy);
+  font-size:16px;
+  line-height:1.4;
+}
+.brand small{
+  color:var(--muted);
+  font-size:11px;
+}
+nav{
+  display:flex;
+  align-items:center;
+  gap:19px;
+}
+nav a{
+  font-size:11px;
+  font-weight:bold;
+  color:#40536a;
+  padding:30px 0;
+  border-bottom:3px solid transparent;
+}
+nav a:hover{
+  color:var(--blue);
+  border-color:var(--gold);
+}
+nav .admin{
+  background:var(--navy);
+  color:white;
+  padding:10px 16px;
+  border-radius:3px;
+  border:0;
+}
+.menu-btn{
+  display:none;
+  border:1px solid #ddd;
+  background:white;
+  padding:8px 12px;
+  font-size:22px;
+  cursor:pointer;
+}
+
+/* HERO */
+.hero{
+  min-height:490px;
+  display:flex;
+  align-items:center;
+  color:white;
+  background:
+  linear-gradient(90deg,#092744ee,#10365fba,#10365f45),
+  url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1900&q=85') center/cover;
+}
+.hero-content{max-width:720px;padding:85px 0}
+.eyebrow{
+  color:#f4d58e;
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:2px;
+}
+.hero h1{
+  font-size:clamp(36px,5vw,58px);
+  line-height:1.16;
+  margin:15px 0;
+}
+.hero p{
+  color:#e7edf4;
+  max-width:650px;
+  font-size:15px;
+  margin-bottom:27px;
+}
+.btn{
+  display:inline-block;
+  padding:12px 21px;
+  background:var(--gold);
+  color:#173653;
+  font-weight:bold;
+  font-size:12px;
+  border-radius:3px;
+}
+.btn-outline{
+  display:inline-block;
+  padding:11px 20px;
+  color:white;
+  border:1px solid #ffffffaa;
+  margin-left:8px;
+  font-size:12px;
+}
+
+/* MENU CEPAT */
+.quick{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  background:white;
+  box-shadow:0 10px 35px #00000013;
+  margin-top:-30px;
+  position:relative;
+}
+.quick a{
+  padding:22px 15px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  border-right:1px solid #e5ebf1;
+}
 .quick a:last-child{border:0}
-.ico{height:42px;width:42px;border-radius:50%;background:#edf4fa;color:var(--blue);display:grid;place-items:center;font-size:20px;flex:none}
-.quick b{display:block;color:var(--navy);font-size:13px}
-.quick small{font-size:11px;color:var(--muted)}
-section{padding:72px 0}
-.soft{background:var(--pale)}
-.title{text-align:center;max-width:700px;margin:0 auto 35px}
-.title span,.tag{font-size:11px;color:#a47b28;font-weight:bold;letter-spacing:1.5px;text-transform:uppercase}
-.title h2{color:var(--navy);font-size:31px;line-height:1.2;margin:8px 0 12px}
-.title p{color:var(--muted);font-size:14px;margin:0}
-.profile{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
-.photo{height:340px;position:relative;overflow:hidden;background:#dce8f2}
-.photo img{width:100%;height:100%;object-fit:cover}
-.caption{position:absolute;bottom:0;left:0;right:0;padding:34px 20px 16px;color:white;font-weight:bold;background:linear-gradient(transparent,#092744df)}
-.profile h2{font-size:30px;line-height:1.2;color:var(--navy);margin:10px 0 15px}
-.profile p{font-size:14px;color:var(--muted)}
-.checks{padding:0;list-style:none}
-.checks li{padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}
-.checks li:before{content:"✓";color:#ad842e;font-weight:bold;margin-right:10px}
-.vision{background:var(--navy);color:white;border-left:5px solid var(--gold);padding:34px 38px;display:flex;justify-content:space-between;gap:20px;align-items:center}
-.vision h2{margin:5px 0;font-size:29px}
-.vision p{color:#dce8f3;margin:0;font-size:14px;max-width:820px}
-.star{font-size:45px;color:var(--gold)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{border:1px solid var(--line);background:#fff;border-radius:4px;overflow:hidden;transition:.2s}
-.card:hover{transform:translateY(-4px);box-shadow:0 12px 30px #102b5215}
-.card img{width:100%;height:185px;object-fit:cover;display:block}
-.body{padding:18px}
-.date{font-size:10px;color:#a47b28;font-weight:bold}
-.body h3{color:var(--navy);font-size:17px;line-height:1.35;margin:8px 0}
-.body p{color:var(--muted);font-size:13px}
-.more{font-size:11px;color:var(--blue);font-weight:bold}
-.people{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.person{text-align:center;background:white;border:1px solid var(--line);padding:22px 12px}
-.avatar{width:80px;height:80px;border-radius:50%;background:#eaf2f9;margin:0 auto 12px;display:grid;place-items:center;color:var(--blue);font-size:30px}
-.person b{display:block;color:var(--navy);font-size:13px}
-.person small{color:var(--muted);font-size:11px}
-.stats{background:var(--blue);color:white;padding:32px 0}
-.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
-.stats strong{display:block;color:#ffe2a0;font-size:23px}
-.stats span{font-size:12px;color:#e1edf8}
-.gallery{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:170px 170px;gap:12px}
-.gallery img{width:100%;height:100%;object-fit:cover}
+.quick-icon{
+  width:43px;
+  height:43px;
+  border-radius:50%;
+  background:#edf4fa;
+  color:var(--blue);
+  display:grid;
+  place-items:center;
+  font-size:21px;
+  flex-shrink:0;
+}
+.quick b{
+  display:block;
+  color:var(--navy);
+  font-size:13px;
+}
+.quick small{
+  color:var(--muted);
+  font-size:11px;
+}
+
+/* SECTION UMUM */
+section{padding:75px 0}
+.soft{background:var(--light)}
+.section-title{
+  text-align:center;
+  max-width:720px;
+  margin:0 auto 40px;
+}
+.section-title span{
+  color:#a47b28;
+  font-size:11px;
+  font-weight:bold;
+  letter-spacing:2px;
+}
+.section-title h2{
+  color:var(--navy);
+  font-size:31px;
+  line-height:1.3;
+  margin:8px 0;
+}
+.section-title p{
+  color:var(--muted);
+  font-size:14px;
+}
+
+/* PROFIL */
+.profile{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:45px;
+  align-items:center;
+}
+.profile-photo{
+  height:355px;
+  overflow:hidden;
+  position:relative;
+}
+.profile-photo img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.photo-caption{
+  position:absolute;
+  bottom:0;
+  left:0;
+  right:0;
+  padding:35px 20px 15px;
+  color:white;
+  font-weight:bold;
+  background:linear-gradient(transparent,#092744dd);
+}
+.profile h2{
+  color:var(--navy);
+  font-size:30px;
+  line-height:1.3;
+  margin:12px 0;
+}
+.profile p{
+  color:var(--muted);
+  font-size:14px;
+  margin-bottom:12px;
+}
+.checklist{
+  list-style:none;
+  margin-top:15px;
+}
+.checklist li{
+  padding:8px 0;
+  border-bottom:1px solid #e2eaf1;
+  font-size:13px;
+}
+.checklist li:before{
+  content:"✓";
+  color:#b18a38;
+  font-weight:bold;
+  margin-right:10px;
+}
+
+/* VISI MISI */
+.vision{
+  background:var(--navy);
+  color:white;
+  padding:38px;
+  border-left:6px solid var(--gold);
+}
+.vision h2{
+  font-size:34px;
+  margin:8px 0;
+}
+.vision p{
+  color:#e0eaf3;
+  font-size:14px;
+}
+.vision .eyebrow{color:#f4d58e}
+
+/* BERITA */
+.news-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:23px;
+}
+.news-card{
+  border:1px solid #e3eaf1;
+  background:white;
+  transition:.25s;
+}
+.news-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 12px 30px #00000012;
+}
+.news-card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+  display:block;
+}
+.news-body{padding:19px}
+.news-category{
+  color:#a47b28;
+  font-size:10px;
+  font-weight:bold;
+  letter-spacing:1px;
+}
+.news-body h3{
+  color:var(--navy);
+  font-size:17px;
+  line-height:1.4;
+  margin:8px 0;
+}
+.news-body p{
+  color:var(--muted);
+  font-size:13px;
+  margin-bottom:13px;
+}
+.read-more{
+  color:var(--blue);
+  font-size:11px;
+  font-weight:bold;
+}
+
+/* GURU */
+.teacher-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+}
+.teacher{
+  background:white;
+  border:1px solid #e3eaf1;
+  padding:25px 12px;
+  text-align:center;
+}
+.teacher-icon{
+  width:85px;
+  height:85px;
+  background:#eaf2f9;
+  color:var(--blue);
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  margin:0 auto 12px;
+  font-size:35px;
+}
+.teacher b{
+  display:block;
+  color:var(--navy);
+  font-size:13px;
+}
+.teacher small{
+  color:var(--muted);
+  font-size:11px;
+}
+
+/* STATISTIK */
+.stats{
+  background:var(--blue);
+  color:white;
+  padding:38px 0;
+}
+.stats-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  text-align:center;
+}
+.stats strong{
+  display:block;
+  font-size:25px;
+  color:#ffdfa0;
+}
+.stats span{font-size:12px}
+
+/* GALERI */
+.gallery{
+  display:grid;
+  grid-template-columns:1.2fr 1fr 1fr;
+  grid-template-rows:180px 180px;
+  gap:12px;
+}
+.gallery img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
 .gallery img:first-child{grid-row:span 2}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.contactbox{border:1px solid var(--line);padding:24px}
-.contactbox h3{color:var(--navy);margin-top:0}
-.contactbox p,.contactbox div{font-size:13px;color:var(--muted)}
-.contactbox div{padding:9px 0;border-bottom:1px solid var(--line)}
-footer{background:#092744;color:#e4edf6;padding:38px 0 16px}
-.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:25px;padding-bottom:25px}
-.foot h3,.foot h4{margin:0 0 10px}
-.foot p,.foot a{font-size:12px;color:#c1d0df}
-.foot a{display:block;margin:6px 0}
-.copy{border-top:1px solid #ffffff26;padding-top:14px;color:#a9bdcf;font-size:11px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
-@media(max-width:900px){
-nav{display:none;position:absolute;top:86px;left:0;right:0;background:white;padding:12px 4%;box-shadow:0 10px 25px #102b5218;flex-direction:column;align-items:stretch;gap:0}
-nav.open{display:flex}
-nav a{padding:12px 4px;border-bottom:1px solid var(--line)}
-.hamb{display:block}
-.quick{grid-template-columns:1fr 1fr}
-.quick a:nth-child(2){border-right:0}
-.quick a:nth-child(-n+2){border-bottom:1px solid var(--line)}
-.profile{gap:25px}
-.people{grid-template-columns:repeat(2,1fr)}
+
+/* KONTAK */
+.contact-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:25px;
+}
+.contact-box{
+  background:white;
+  border:1px solid #e2eaf1;
+  padding:27px;
+}
+.contact-box h3{
+  color:var(--navy);
+  margin-bottom:12px;
+}
+.contact-box p{
+  color:var(--muted);
+  font-size:13px;
+  margin-bottom:12px;
+}
+.contact-box .info{
+  border-bottom:1px solid #e5ebf1;
+  padding:10px 0;
+  color:var(--muted);
+  font-size:13px;
+}
+
+/* FOOTER */
+footer{
+  background:#092744;
+  color:white;
+  padding:45px 0 18px;
+}
+.footer-grid{
+  display:grid;
+  grid-template-columns:1.5fr 1fr 1fr;
+  gap:30px;
+  padding-bottom:28px;
+}
+footer h3,footer h4{margin-bottom:12px}
+footer p,footer a{
+  color:#c5d3e0;
+  font-size:12px;
+}
+footer a{display:block;margin:7px 0}
+.copyright{
+  border-top:1px solid #ffffff28;
+  padding-top:16px;
+  color:#afc1d2;
+  font-size:11px;
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+/* RESPONSIVE */
+@media(max-width:950px){
+  .menu-btn{display:block}
+  nav{
+    display:none;
+    position:absolute;
+    top:88px;
+    left:0;
+    right:0;
+    background:white;
+    flex-direction:column;
+    align-items:stretch;
+    gap:0;
+    padding:12px 4%;
+    box-shadow:0 10px 20px #00000015;
+  }
+  nav.open{display:flex}
+  nav a{
+    padding:12px 5px;
+    border-bottom:1px solid #eee;
+  }
+  nav .admin{margin-top:8px;text-align:center}
+  .quick{grid-template-columns:1fr 1fr}
+  .quick a:nth-child(2){border-right:0}
+  .quick a:nth-child(-n+2){border-bottom:1px solid #eee}
+  .profile{gap:25px}
+  .teacher-grid{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:600px){
-.top .wrap{justify-content:center;text-align:center}
-.brand b{font-size:12px}
-.logo{width:47px;height:47px}
-.hero{min-height:440px}
-.hero-text{padding:60px 0}
-.hero p{font-size:14px}
-.quick{margin-top:-15px}
-.quick a{padding:14px 10px}
-.ico{width:35px;height:35px}
-.quick b{font-size:12px}
-.quick small{font-size:10px}
-section{padding:52px 0}
-.title h2,.profile h2{font-size:25px}
-.profile{grid-template-columns:1fr}
-.photo{height:250px}
-.vision{padding:25px;display:block}
-.star{display:none}
-.cards{grid-template-columns:1fr}
-.people{grid-template-columns:1fr 1fr}
-.gallery{grid-template-columns:1fr 1fr;grid-template-rows:140px 140px 140px}
-.gallery img:first-child{grid-row:auto}
-.contact{grid-template-columns:1fr}
-.foot{grid-template-columns:1fr;gap:18px}
-.stats strong{font-size:18px}
-.stats span{font-size:10px}
+  .topbar .container{justify-content:center;text-align:center}
+  .brand h2{font-size:12px}
+  .brand small{font-size:10px}
+  .logo{width:49px;height:49px}
+  .hero{min-height:430px}
+  .hero-content{padding:60px 0}
+  .hero p{font-size:13px}
+  .quick{margin-top:-15px}
+  .quick a{padding:14px 8px;gap:8px}
+  .quick b{font-size:11px}
+  .quick small{font-size:9px}
+  .quick-icon{width:35px;height:35px}
+  section{padding:52px 0}
+  .section-title h2{font-size:25px}
+  .profile{grid-template-columns:1fr}
+  .profile-photo{height:250px}
+  .profile h2{font-size:25px}
+  .vision{padding:25px}
+  .vision h2{font-size:27px}
+  .news-grid{grid-template-columns:1fr}
+  .teacher-grid{grid-template-columns:1fr 1fr}
+  .stats strong{font-size:18px}
+  .stats span{font-size:10px}
+  .gallery{
+    grid-template-columns:1fr 1fr;
+    grid-template-rows:140px 140px 140px;
+  }
+  .gallery img:first-child{grid-row:auto}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
 }
 </style>
 </head>
+
 <body>
 
-<div class="top">
-<div class="wrap">
-<span>✉ Informasi Sekolah dan Layanan Publik</span>
-<span>SD Negeri Kedungrejo 1 · Kecamatan Bantaran · Kabupaten Probolinggo</span>
-</div>
+<!-- BAR INFORMASI -->
+<div class="topbar">
+  <div class="container">
+    <span>✉ WEBSITE RESMI SD NEGERI KEDUNGREJO 1</span>
+    <span>Kecamatan Bantaran · Kabupaten Probolinggo</span>
+  </div>
 </div>
 
+<!-- HEADER DAN LOGO -->
 <header>
-<div class="wrap head">
-<a class="brand" href="#beranda">
-<div class="logo">SD</div>
-<div>
-<b>SD NEGERI KEDUNGREJO 1</b>
-<small>Sekolah Dasar Negeri · Kabupaten Probolinggo</small>
-</div>
-</a>
-<button class="hamb" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Buka menu">☰</button>
-<nav>
-<a href="#beranda">BERANDA</a>
-<a href="#profil">PROFIL</a>
-<a href="#visi">VISI & MISI</a>
-<a href="#guru">GTK</a>
-<a href="#berita">BERITA</a>
-<a href="#galeri">GALERI</a>
-<a href="#kontak">KONTAK</a>
-<a class="admin" href="#kontak">ADMIN</a>
-</nav>
-</div>
+  <div class="container header-content">
+
+    <a class="brand" href="#beranda">
+      <div class="logo">
+        <img src="logo-sekolah.png" alt="Logo SD Negeri Kedungrejo 1">
+      </div>
+      <div>
+        <h2>SD NEGERI KEDUNGREJO 1</h2>
+        <small>Kec. Bantaran · Kab. Probolinggo</small>
+      </div>
+    </a>
+
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="Buka menu">☰</button>
+
+    <nav id="navigation">
+      <a href="#beranda">BERANDA</a>
+      <a href="#profil">PROFIL</a>
+      <a href="#visi">VISI & MISI</a>
+      <a href="#guru">GTK</a>
+      <a href="#berita">BERITA</a>
+      <a href="#galeri">GALERI</a>
+      <a href="#kontak">KONTAK</a>
+      <a class="admin" href="#kontak">ADMIN</a>
+    </nav>
+
+  </div>
 </header>
 
 <main>
+
+<!-- BERANDA -->
 <section class="hero" id="beranda">
-<div class="wrap">
-<div class="hero-text">
-<div class="crumb">Beranda / SD Negeri Kedungrejo 1</div>
-<span class="eyebrow">Selamat Datang di Website Resmi</span>
-<h1>Membangun Generasi<br>Unggul dan Berkarakter</h1>
-<p>SD Negeri Kedungrejo 1 berkomitmen menghadirkan pendidikan bermutu, lingkungan belajar yang menyenangkan, serta penguatan karakter berlandaskan nilai-nilai Pancasila.</p>
-<a class="btn" href="#profil">PROFIL SEKOLAH　→</a>
-<a class="btn alt" href="#berita">LIHAT KEGIATAN</a>
-</div>
-</div>
+  <div class="container">
+    <div class="hero-content">
+      <span class="eyebrow">SELAMAT DATANG DI WEBSITE RESMI</span>
+      <h1>SD Negeri Kedungrejo 1</h1>
+      <p>
+        Mewujudkan generasi yang cerdas, berkarakter, kreatif,
+        mandiri, dan berlandaskan nilai-nilai Pancasila.
+        Bersama membangun pendidikan yang berkualitas.
+      </p>
+      <a class="btn" href="#profil">PROFIL SEKOLAH →</a>
+      <a class="btn-outline" href="#berita">KEGIATAN SEKOLAH</a>
+    </div>
+  </div>
 </section>
 
-<div class="wrap">
-<div class="quick">
-<a href="#profil"><span class="ico">▣</span><span><b>Profil Sekolah</b><small>Identitas dan sejarah</small></span></a>
-<a href="#guru"><span class="ico">♙</span><span><b>Guru & Tendik</b><small>Kenali pendidik kami</small></span></a>
-<a href="#berita"><span class="ico">▤</span><span><b>Berita Sekolah</b><small>Informasi terbaru</small></span></a>
-<a href="#galeri"><span class="ico">▧</span><span><b>Galeri Kegiatan</b><small>Foto aktivitas sekolah</small></span></a>
-</div>
+<!-- MENU CEPAT -->
+<div class="container">
+  <div class="quick">
+    <a href="#profil">
+      <span class="quick-icon">▣</span>
+      <span><b>Profil Sekolah</b><small>Identitas dan sejarah</small></span>
+    </a>
+    <a href="#guru">
+      <span class="quick-icon">♙</span>
+      <span><b>Guru & Tendik</b><small>Tenaga pendidik</small></span>
+    </a>
+    <a href="#berita">
+      <span class="quick-icon">▤</span>
+      <span><b>Berita Sekolah</b><small>Informasi terbaru</small></span>
+    </a>
+    <a href="#galeri">
+      <span class="quick-icon">▧</span>
+      <span><b>Galeri Kegiatan</b><small>Dokumentasi foto</small></span>
+    </a>
+  </div>
 </div>
 
+<!-- PROFIL -->
 <section id="profil">
-<div class="wrap profile">
-<div class="photo">
-<img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1100&q=85" alt="Ilustrasi lingkungan sekolah">
-<div class="caption">SD Negeri Kedungrejo 1 · SMART PANCASILA</div>
-</div>
-<div>
-<span class="tag">Profil Sekolah</span>
-<h2>Pendidikan untuk masa depan yang lebih baik.</h2>
-<p>Selamat datang di website resmi SD Negeri Kedungrejo 1, Kecamatan Bantaran, Kabupaten Probolinggo. Website ini menjadi sarana informasi, komunikasi, dan publikasi program serta kegiatan sekolah.</p>
-<p>Kami berupaya menciptakan suasana belajar yang aman, inklusif, kreatif, dan mendukung setiap peserta didik mengembangkan potensinya.</p>
-<ul class="checks">
-<li>Pembelajaran aktif, kreatif, dan menyenangkan</li>
-<li>Penguatan karakter dan budaya positif</li>
-<li>Kolaborasi sekolah, keluarga, dan masyarakat</li>
-</ul>
-</div>
-</div>
+  <div class="container profile">
+
+    <div class="profile-photo">
+      <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1100&q=85" alt="Ilustrasi sekolah">
+      <div class="photo-caption">SD NEGERI KEDUNGREJO 1</div>
+    </div>
+
+    <div>
+      <span class="eyebrow">PROFIL SEKOLAH</span>
+      <h2>Mendidik dengan hati, membangun generasi berprestasi.</h2>
+
+      <p>
+        Selamat datang di website resmi SD Negeri Kedungrejo 1,
+        Kecamatan Bantaran, Kabupaten Probolinggo, Jawa Timur.
+      </p>
+
+      <p>
+        Website ini menjadi media informasi, komunikasi,
+        dokumentasi, serta publikasi berbagai kegiatan pendidikan
+        dan prestasi sekolah.
+      </p>
+
+      <ul class="checklist">
+        <li>Pembelajaran aktif dan menyenangkan</li>
+        <li>Penguatan karakter peserta didik</li>
+        <li>Pengembangan literasi dan numerasi</li>
+        <li>Kolaborasi sekolah dan masyarakat</li>
+      </ul>
+    </div>
+
+  </div>
 </section>
 
+<!-- VISI MISI -->
 <section class="soft" id="visi">
-<div class="wrap">
-<div class="vision">
-<div>
-<span class="eyebrow">Nilai dan budaya sekolah</span>
-<h2>SMART PANCASILA</h2>
-<p>Mengembangkan peserta didik yang cerdas, berkarakter, mandiri, bergotong royong, dan mengamalkan nilai-nilai Pancasila. Rumusan visi dan misi resmi sekolah dapat dilengkapi pada bagian ini.</p>
-</div>
-<div class="star">✦</div>
-</div>
-</div>
+  <div class="container">
+    <div class="vision">
+      <span class="eyebrow">VISI DAN BUDAYA SEKOLAH</span>
+      <h2>SMART PANCASILA</h2>
+      <p>
+        Mewujudkan peserta didik yang cerdas, berkarakter,
+        mandiri, kreatif, bergotong royong, dan mengamalkan
+        nilai-nilai Pancasila dalam kehidupan sehari-hari.
+      </p>
+      <br>
+      <p>
+        Rumusan visi dan misi resmi sekolah dapat disesuaikan
+        dengan dokumen kurikulum dan program sekolah.
+      </p>
+    </div>
+  </div>
 </section>
 
+<!-- BERITA -->
 <section id="berita">
-<div class="wrap">
-<div class="title">
-<span>Informasi dan Publikasi</span>
-<h2>Berita & Kegiatan Sekolah</h2>
-<p>Ikuti kabar terbaru, aktivitas pembelajaran, program sekolah, dan prestasi peserta didik SD Negeri Kedungrejo 1.</p>
-</div>
-<div class="cards">
-<article class="card">
-<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80" alt="Kegiatan belajar">
-<div class="body">
-<span class="date">KEGIATAN PEMBELAJARAN</span>
-<h3>Belajar Aktif dan Menyenangkan di Sekolah</h3>
-<p>Contoh tampilan dokumentasi kegiatan pembelajaran dan aktivitas peserta didik.</p>
-<a class="more" href="#kontak">BACA SELENGKAPNYA →</a>
-</div>
-</article>
-<article class="card">
-<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=80" alt="Siswa belajar bersama">
-<div class="body">
-<span class="date">PROGRAM SEKOLAH</span>
-<h3>Membangun Karakter dan Kebiasaan Positif</h3>
-<p>Contoh tampilan informasi program dan pembiasaan sekolah.</p>
-<a class="more" href="#kontak">BACA SELENGKAPNYA →</a>
-</div>
-</article>
-<article class="card">
-<img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=900&q=80" alt="Guru mendampingi siswa">
-<div class="body">
-<span class="date">INFORMASI SEKOLAH</span>
-<h3>Kolaborasi Guru dan Peserta Didik</h3>
-<p>Contoh tampilan berita dan dokumentasi warga sekolah.</p>
-<a class="more" href="#kontak">BACA SELENGKAPNYA →</a>
-</div>
-</article>
-</div>
-</div>
+  <div class="container">
+
+    <div class="section-title">
+      <span>INFORMASI SEKOLAH</span>
+      <h2>Berita & Kegiatan Sekolah</h2>
+      <p>
+        Informasi kegiatan pembelajaran, program sekolah,
+        pengumuman, dan prestasi peserta didik.
+      </p>
+    </div>
+
+    <div class="news-grid">
+
+      <article class="news-card">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80" alt="Pembelajaran">
+        <div class="news-body">
+          <span class="news-category">KEGIATAN PEMBELAJARAN</span>
+          <h3>Belajar Aktif dan Menyenangkan</h3>
+          <p>Dokumentasi kegiatan pembelajaran dan aktivitas peserta didik di sekolah.</p>
+          <a class="read-more" href="#galeri">SELENGKAPNYA →</a>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=80" alt="Aktivitas siswa">
+        <div class="news-body">
+          <span class="news-category">PROGRAM SEKOLAH</span>
+          <h3>Membangun Karakter Positif</h3>
+          <p>Berbagai kegiatan pembiasaan untuk membentuk karakter peserta didik.</p>
+          <a class="read-more" href="#galeri">SELENGKAPNYA →</a>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=900&q=80" alt="Guru dan siswa">
+        <div class="news-body">
+          <span class="news-category">INFORMASI SEKOLAH</span>
+          <h3>Kolaborasi Guru dan Siswa</h3>
+          <p>Dokumentasi aktivitas dan kolaborasi warga sekolah.</p>
+          <a class="read-more" href="#galeri">SELENGKAPNYA →</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
 </section>
 
+<!-- GURU -->
 <section class="soft" id="guru">
-<div class="wrap">
-<div class="title">
-<span>Sumber Daya Sekolah</span>
-<h2>Guru & Tenaga Kependidikan</h2>
-<p>Informasi pendidik dan tenaga kependidikan SD Negeri Kedungrejo 1.</p>
-</div>
-<div class="people">
-<div class="person"><div class="avatar">♙</div><b>Kepala Sekolah</b><small>Nama dan foto dapat dilengkapi</small></div>
-<div class="person"><div class="avatar">♙</div><b>Guru Kelas</b><small>Nama dan foto dapat dilengkapi</small></div>
-<div class="person"><div class="avatar">♙</div><b>Guru Mata Pelajaran</b><small>Nama dan foto dapat dilengkapi</small></div>
-<div class="person"><div class="avatar">♙</div><b>Tenaga Kependidikan</b><small>Nama dan foto dapat dilengkapi</small></div>
-</div>
-</div>
+  <div class="container">
+
+    <div class="section-title">
+      <span>SUMBER DAYA SEKOLAH</span>
+      <h2>Guru & Tenaga Kependidikan</h2>
+      <p>Kenali para pendidik dan tenaga kependidikan kami.</p>
+    </div>
+
+    <div class="teacher-grid">
+      <div class="teacher">
+        <div class="teacher-icon">♙</div>
+        <b>Kepala Sekolah</b>
+        <small>Nama dapat dilengkapi</small>
+      </div>
+
+      <div class="teacher">
+        <div class="teacher-icon">♙</div>
+        <b>Guru Kelas</b>
+        <small>Nama dapat dilengkapi</small>
+      </div>
+
+      <div class="teacher">
+        <div class="teacher-icon">♙</div>
+        <b>Guru Mata Pelajaran</b>
+        <small>Nama dapat dilengkapi</small>
+      </div>
+
+      <div class="teacher">
+        <div class="teacher-icon">♙</div>
+        <b>Tenaga Kependidikan</b>
+        <small>Nama dapat dilengkapi</small>
+      </div>
+    </div>
+
+  </div>
 </section>
 
+<!-- INFORMASI UNGGULAN -->
 <div class="stats">
-<div class="wrap">
-<div><strong>SMART</strong><span>Budaya sekolah</span></div>
-<div><strong>PANCASILA</strong><span>Landasan karakter</span></div>
-<div><strong>BERSAMA</strong><span>Membangun masa depan</span></div>
-</div>
+  <div class="container stats-grid">
+    <div>
+      <strong>SMART</strong>
+      <span>Budaya sekolah</span>
+    </div>
+    <div>
+      <strong>PANCASILA</strong>
+      <span>Landasan karakter</span>
+    </div>
+    <div>
+      <strong>BERSAMA</strong>
+      <span>Membangun masa depan</span>
+    </div>
+  </div>
 </div>
 
+<!-- GALERI -->
 <section id="galeri">
-<div class="wrap">
-<div class="title">
-<span>Dokumentasi Sekolah</span>
-<h2>Galeri Kegiatan</h2>
-<p>Contoh tata letak dokumentasi foto kegiatan belajar dan aktivitas warga sekolah.</p>
-</div>
-<div class="gallery">
-<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=80" alt="Pembelajaran">
-<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=80" alt="Belajar bersama">
-<img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=700&q=80" alt="Kegiatan siswa">
-<img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=700&q=80" alt="Sekolah">
-<img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=700&q=80" alt="Guru dan siswa">
-</div>
-</div>
+  <div class="container">
+
+    <div class="section-title">
+      <span>DOKUMENTASI SEKOLAH</span>
+      <h2>Galeri Kegiatan</h2>
+      <p>Potret kegiatan dan aktivitas SD Negeri Kedungrejo 1.</p>
+    </div>
+
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=80" alt="Pembelajaran siswa">
+      <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=80" alt="Siswa belajar">
+      <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=700&q=80" alt="Kegiatan belajar">
+      <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=700&q=80" alt="Gedung sekolah">
+      <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=700&q=80" alt="Guru mengajar">
+    </div>
+
+  </div>
 </section>
 
+<!-- KONTAK -->
 <section class="soft" id="kontak">
-<div class="wrap">
-<div class="title">
-<span>Hubungi Kami</span>
-<h2>Informasi dan Kontak Sekolah</h2>
-<p>Informasi lebih lanjut mengenai layanan pendidikan dan kegiatan sekolah.</p>
-</div>
-<div class="contact">
-<div class="contactbox">
-<h3>SD Negeri Kedungrejo 1</h3>
-<div>📍 Kecamatan Bantaran, Kabupaten Probolinggo, Jawa Timur</div>
-<div>🏫 Jenjang Pendidikan: Sekolah Dasar</div>
-<div>✉ Kontak resmi: silakan ditambahkan</div>
-</div>
-<div class="contactbox">
-<h3>Terhubung dengan Sekolah</h3>
-<p>Website ini menjadi media informasi publik dan dokumentasi kegiatan SD Negeri Kedungrejo 1.</p>
-<a class="btn" href="#beranda">KEMBALI KE BERANDA ↑</a>
-</div>
-</div>
-</div>
+  <div class="container">
+
+    <div class="section-title">
+      <span>LAYANAN INFORMASI</span>
+      <h2>Hubungi Kami</h2>
+      <p>Informasi dan komunikasi SD Negeri Kedungrejo 1.</p>
+    </div>
+
+    <div class="contact-grid">
+
+      <div class="contact-box">
+        <h3>SD Negeri Kedungrejo 1</h3>
+        <div class="info">📍 Kecamatan Bantaran, Kabupaten Probolinggo, Jawa Timur</div>
+        <div class="info">🏫 Jenjang: Sekolah Dasar</div>
+        <div class="info">✉ Email: Silakan dilengkapi</div>
+        <div class="info">☎ Telepon: Silakan dilengkapi</div>
+      </div>
+
+      <div class="contact-box">
+        <h3>Informasi Sekolah</h3>
+        <p>
+          Website ini merupakan media informasi publik,
+          dokumentasi kegiatan, dan publikasi program
+          SD Negeri Kedungrejo 1.
+        </p>
+        <a href="#beranda" class="btn">KEMBALI KE BERANDA ↑</a>
+      </div>
+
+    </div>
+  </div>
 </section>
+
 </main>
 
+<!-- FOOTER -->
 <footer>
-<div class="wrap">
-<div class="foot">
-<div>
-<h3>SD NEGERI KEDUNGREJO 1</h3>
-<p>Website resmi sekolah sebagai media informasi, komunikasi, dan publikasi kegiatan pendidikan.</p>
-<p>SMART PANCASILA</p>
-</div>
-<div>
-<h4>Menu Utama</h4>
-<a href="#profil">Profil Sekolah</a>
-<a href="#visi">Visi & Misi</a>
-<a href="#guru">Guru & Tendik</a>
-</div>
-<div>
-<h4>Informasi</h4>
-<a href="#berita">Berita Sekolah</a>
-<a href="#galeri">Galeri Kegiatan</a>
-<a href="#kontak">Kontak</a>
-</div>
-</div>
-<div class="copy">
-<span>© <span id="year"></span> SD Negeri Kedungrejo 1. Hak cipta dilindungi.</span>
-<span>Kecamatan Bantaran · Kabupaten Probolinggo</span>
-</div>
-</div>
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div>
+        <h3>SD NEGERI KEDUNGREJO 1</h3>
+        <p>
+          Website resmi sekolah sebagai sarana informasi,
+          komunikasi, dan publikasi kegiatan pendidikan.
+        </p>
+        <br>
+        <p>SMART PANCASILA</p>
+      </div>
+
+      <div>
+        <h4>MENU UTAMA</h4>
+        <a href="#profil">Profil Sekolah</a>
+        <a href="#visi">Visi dan Misi</a>
+        <a href="#guru">Guru dan Tendik</a>
+      </div>
+
+      <div>
+        <h4>INFORMASI</h4>
+        <a href="#berita">Berita Sekolah</a>
+        <a href="#galeri">Galeri Kegiatan</a>
+        <a href="#kontak">Kontak Sekolah</a>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      <span>© <span id="year"></span> SD Negeri Kedungrejo 1. Hak cipta dilindungi.</span>
+      <span>Kecamatan Bantaran · Kabupaten Probolinggo</span>
+    </div>
+
+  </div>
 </footer>
 
 <script>
-document.getElementById('year').textContent=new Date().getFullYear();
-document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('nav').classList.remove('open')));
+function toggleMenu(){
+  document.getElementById("navigation").classList.toggle("open");
+}
+
+document.querySelectorAll("#navigation a").forEach(function(link){
+  link.addEventListener("click",function(){
+    document.getElementById("navigation").classList.remove("open");
+  });
+});
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
 </script>
+
 </body>
 </html>
